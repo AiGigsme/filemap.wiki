@@ -1,14 +1,13 @@
 # FileMap
 
-FileMap is a standalone Rust/egui visual disk and file manager. It scans a drive or folder and maps everything by size: a squarified treemap where each rectangle's area is proportional to file size, colored by type, including hidden files.
+Visual disk & file manager in Rust. FileMap scans a hard drive or folder and **maps everything by size**: a squarified treemap where each rectangle's area is proportional to file size, colored by type, including hidden files.
 
-Click any block to inspect permissions, owner, hidden state, symlink target and sizes, and to manage the file (open, reveal, edit text, rename, duplicate, copy/move, chmod, move to Trash).
+Click any block to inspect the file's actual settings — permissions (`rwxrwxrwx` + octal, owner/group/other), uid:gid, hidden state (dotfile and macOS `chflags` flag), symlink target, apparent and on-disk size, and modified/created timestamps — and manage it: open, reveal, edit text in the built-in editor, rename, duplicate, copy/move, create, chmod, hidden-flag toggle, move to Trash, or delete permanently (extra confirmation; deleting `/` is refused).
 
 ## Start here
 
-- Installation (prebuilt releases for macOS/Linux/Windows, or build from source): see the [README](https://github.com/AiGigsme/filemap#install)
-- Views: Treemap, Files table, Largest, Types, Analyzer (cleanup advice), and the Ollama + AI manager tab — details in the README.
-- Source: https://github.com/AiGigsme/filemap
+- [[Getting-Started]] — install (prebuilt releases or from source), first scan, settings
+- [[Views-and-Analyzer]] — Treemap, Files, Largest, Types, Analyzer, Ollama tab, safety notes
+- [[Building-and-Releases]] — building, packaging, CI, tests
 
-This wiki complements the README; the README remains the canonical description.
-Welcome to the filemap wiki!
+Source and canonical description: https://github.com/AiGigsme/filemap (README.md)
