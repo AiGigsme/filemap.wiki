@@ -4,3 +4,5 @@
 - [[Getting-Started]]
 - [[Views-and-Analyzer]]
 - [[Building-and-Releases]]
+- [[Troubleshooting]]
+- [[Architecture]]

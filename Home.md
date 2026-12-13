@@ -9,5 +9,7 @@ Click any block to inspect the file's actual settings — permissions (`rwxrwxrw
 - [[Getting-Started]] — install (prebuilt releases or from source), first scan, settings
 - [[Views-and-Analyzer]] — Treemap, Files, Largest, Types, Analyzer, Ollama tab, safety notes
 - [[Building-and-Releases]] — building, packaging, CI, tests
+- [[Troubleshooting]] — scans, permissions, first-launch and safety questions
+- [[Architecture]] — how the crate is put together
 
 Source and canonical description: https://github.com/AiGigsme/filemap (README.md)
